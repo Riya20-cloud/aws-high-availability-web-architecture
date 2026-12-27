@@ -8,6 +8,8 @@ The architecture distributes incoming HTTP traffic across two web servers deploy
 
 ## Architecture
 
+[AWS Architecture Diagram](architecture.png)
+
 **AWS Region:** US East (N. Virginia) – `us-east-1`
 
 ### Network Design
