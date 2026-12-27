@@ -7,8 +7,7 @@ Designed and implemented a highly available web application architecture on Amaz
 The architecture distributes incoming HTTP traffic across two web servers deployed in separate Availability Zones, improving availability and demonstrating core AWS networking concepts.
 
 ## Architecture
-
-[AWS Architecture Diagram](architecture.png)
+![AWS Architecture Diagram](arch.jpeg)
 
 **AWS Region:** US East (N. Virginia) – `us-east-1`
 
